@@ -1,0 +1,174 @@
+/* configurações gerais da pagina */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f4ec;
+    color: #222222;
+}
+
+/* nome da loja */
+.logo-loja {
+     width: 100%;
+    max-width: 350px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* cabeçalho da loja */
+header {
+    background-color: #000000;
+   color: #f8f4ec;
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 3px solid #c5a253;
+}
+
+/*nome da loja*/
+h1 {
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 14px 0 10px;
+    padding: 0 4px;
+    text-align: center;
+    font-weight: 700;
+    color: #B89A63;
+}
+
+/* frase abaixo do nome */
+header p {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #f8f4ec;
+}
+
+/* conteudo principal */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* titulo da seção de produtos */
+h2 {
+    color: #111111;
+    font-size: 26px;
+    border-bottom: 2px solid #c5a253;
+    padding-bottom: 10px;
+}
+
+
+/* Lista de produtos */
+.lista-produtos {
+    display: flex;
+    gap: 14px;
+    margin-top: 30px;
+
+    overflow-x: auto;
+    padding-bottom: 12px;
+
+    scroll-snap-type: x mandatory;
+
+    align-items: flex-start;
+}
+
+/* Cartão individual */
+.produto {
+    background-color: #FFFFFF;
+    border: 1px solid #E8D9B8;
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(17, 17, 17, 0.06);
+
+    flex: 0 0 48%;
+    box-sizing: border-box;
+    scroll-snap-align: start;
+}
+
+/* Imagem do produto */
+.produto img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Nome do produto */
+.produto h3 {
+    color: #111111;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+/* Preço */
+.produto .preco {
+    color: #8A6A24;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Botão de interesse */
+.botao-whatsapp {
+    display: block;
+    background-color: #111111;
+    color: #C5A253;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 14px;
+}
+
+/* Efeito ao passar o mouse */
+.botao-whatsapp:hover {
+    background-color: #C5A253;
+    color: #111111;
+}
+
+/* Adaptação para celulares */
+@media (max-width: 500px) {
+    .lista-produtos {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Rodapé da loja */
+footer {
+    background-color: #111111;
+    color: #F8F4EC;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+    border-top: 3px solid #C5A253;
+}
+
+/* Nome da loja no rodapé */
+footer h2 {
+    color: #C5A253;
+    border-bottom: none;
+    font-size: 19px;
+}
+
+/* Textos do rodapé */
+footer p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.botao-grupo {
+    display: inline-block;
+    background-color: #D4AF62;
+    color: #000000;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.botao-grupo:hover {
+    background-color: #FFFFFF;
+    color: #000000;
+}
